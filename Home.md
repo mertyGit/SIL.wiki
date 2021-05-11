@@ -61,3 +61,10 @@
     * Hex dump : _log_dump_
     * Log message : _log_debug, log_err, log_info, log_verbose, log_warn, log_fatal_
     * Logging flags: _log_set_f, log_has_f_
+  * [[Display]]
+    * Creating and Destroying display: _sil_initDisplay, sil_destroyDisplay_
+    * Retrieving events from Display : _sil_getEventDisplay_
+    * Update display : _sil_updateDisplay_
+    * Retrieving framebuffer type for display : _sil_getTypefromDisplay_ 
+    * Capture whole screen : _sil_screenCapture_
+

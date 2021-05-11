@@ -1,25 +1,142 @@
-# Simple Interactive Layers API documentation
+# Simple Interactive Layers programming documentation
 
-## Programming with SIL
-
-### Compiling
-
-### Basic Structure
-
-### Working with Events
-
-## Layers
-
-## Groups
-
-## Text
-
-## Drawing
-
-## Filters
-
-## Framebuffers
-
-
-
-## Logging
+* **[[Programming with SIL]]**
+  * Compiling
+  * Basic Structure
+  * Working with Events & Handlers
+  * Timers
+* **API Reference**
+  * [[SIL]]
+    * sil_initSIL
+    * sil_destroySIL
+    * sil_setLog
+    * sil_setErr
+    * sil_getErr
+    * sil_err2Txt
+    * sil_mainLoop
+    * sil_quitLoop
+    * sil_setTimeval
+    * sil_getTimeval
+    * sil_setTimerHandler
+  * [[Layer]]
+    * sil_addLayer
+    * sil_mirrorLayer
+    * sil_putPixelLayer
+    * sil_blendPixelLayer
+    * sil_getPixelLayer
+    * sil_getBottom
+    * sil_getTop
+    * sil_destroyLayer
+    * sil_setFlags
+    * sil_clearFlags
+    * sil_checkFlags
+    * sil_setAlphaLayer
+    * sil_setView
+    * sil_resetView
+    * sil_resizeLayer
+    * sil_moveLayer
+    * sil_placeLayer
+    * sil_PNGtoNewLayer
+    * sil_LayersToFB
+    * sil_setKeyHandler
+    * sil_setClickHandler
+    * sil_setHoverHandler
+    * sil_setDragHandler
+    * sil_findHighestClick
+    * sil_findHighestHover
+    * sil_findHighestKeyPress
+    * sil_initSpriteSheet
+    * sil_nextSprite
+    * sil_prevSprite
+    * sil_toAbove
+    * sil_toBelow
+    * sil_toTop
+    * sil_toBottom
+    * sil_swap
+    * sil_hide
+    * sil_show
+    * sil_addCopy
+    * sil_addInstance
+    * sil_clearLayer
+  * [[Groups]]
+    * sil_addLayerGroup
+    * sil_removeLayerGroup
+    * sil_checkLayerGroup
+    * sil_destroyGroup
+    * sil_hideGroup
+    * sil_showGroup
+    * sil_moveGroup
+    * sil_nextSpriteGroup
+    * sil_prevSpriteGroup
+    * sil_setSpriteGroup
+    * sil_resetViewGroup
+    * sil_topGroup
+    * sil_bottomGroup
+  * [[Text]]
+    * sil_loadFont
+    * sil_getPixelFont
+    * sil_getCharFont
+    * sil_getKerningFont
+    * sil_setAlphaFont
+    * sil_destroyFon
+    * sil_getOutlineFont
+    * sil_getHeightFont
+    * sil_drawText
+  * [[Drawing]]
+    * sil_initDraw
+    * sil_PNGintoLayer
+    * sil_paintLayer
+    * sil_getTextWidth
+    * sil_getBackgroundColor
+    * sil_setBackgroundColor
+    * sil_getForegroundColor
+    * sil_setForegroundColor
+    * sil_saveDisplay
+    * sil_saveLayer
+    * sil_drawLine
+    * sil_drawLineAA
+    * sil_drawBigLine
+    * sil_drawBigLineAA
+    * sil_drawCircle
+    * sil_drawCircleAA
+    * sil_drawRectangle
+    * sil_drawPixel
+    * sil_blendPixel
+    * sil_setDrawWidth
+    * sil_getDrawWidth
+    * sil_setZoom
+    * sil_getZoom
+    * sil_rescale
+  * [[Filters]]
+    * sil_cropAlphaFilter
+    * sil_cropFirstpixelFilter
+    * sil_brightnessFilter
+    * sil_blurFilter
+    * sil_borderFilter
+    * sil_alphaFirstpixelFilter
+    * sil_flipxFilter
+    * sil_flipyFilter
+    * sil_rotateColorFilter
+    * sil_reverseColorFilter
+    * sil_grayFilter
+  * [[Framebuffers]]
+    * sil_initFB
+    * sil_destroyFB
+    * sil_putPixelFB
+    * sil_getPixelFB
+    * sil_clearFB
+  * [[Logging]]
+    * log_box_off
+    * log_box_on
+    * log_close
+    * log_debug
+    * log_dump
+    * log_err
+    * log_div
+    * log_info
+    * log_init
+    * log_set_f
+    * log_has_f
+    * log_verbose
+    * log_warn
+    * log_fatal

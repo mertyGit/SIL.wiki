@@ -1,6 +1,6 @@
 # SIL
 
-*[UINT sil_initSil(UINT width, UINT height, char *title, void *hInstance)](#uint-sil_initsiluint-width-uint-height-char-title-void-hinstance)
+* [UINT sil_initSil(UINT width, UINT height, char *title, void *hInstance)](#uint-sil_initsiluint-width-uint-height-char-title-void-hinstance)
 * [void sil_mainLoop()](#void-sil_mainloop)
 * [UINT sil_setLog(char *logname, BYTE flags)](#uint-sil_setlogchar-logname-byte-flags)
 * [void sil_quitLoop()](#void-sil_quitloop)
